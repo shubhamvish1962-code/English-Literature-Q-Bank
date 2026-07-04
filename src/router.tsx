@@ -10,7 +10,7 @@ export const getRouter = () => {
     context: { queryClient },
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
-    basepath: "/ali-net-ai-main",
+    basepath: "/English-Literature-Q-Bank",
   });
 
   return router;

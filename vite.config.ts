@@ -6,7 +6,7 @@ import { TanStackRouterVite } from "@tanstack/router-plugin/vite";
 import path from "path";
 
 export default defineConfig({
-  base: "/ali-net-ai-main/",
+  base: "/English-Literature-Q-Bank/",
   plugins: [
     TanStackRouterVite({
       routesDirectory: "./src/routes",
